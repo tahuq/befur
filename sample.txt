@@ -1,0 +1,7 @@
+Disallow: /tmp/
+User-agent: *
+Disallow: /admin/
+Dissallow: /private/
+Allow: public/
+Crawl-delay: soon
+Sitemap: https://example.com/sitemap.xml
